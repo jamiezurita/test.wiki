@@ -50,10 +50,6 @@ V.	Rate Assignments
 2.	College
 3.	Setup
 4.	Rate Assignments
-•	1.	Click the Following: School System
-2.	College
-3.	Setup
-4.	Rate Assignments 
 •	(This section pertains to school fees: the amounts listed here are for each office and subject taking by the students.)
 VI.	Assessment Entry - Direct
 1.	Click the Following: School System
