@@ -50,4 +50,52 @@ V.	Rate Assignments
 2.	College
 3.	Setup
 4.	Rate Assignments
-•	
+•	1.	Click the Following: School System
+2.	College
+3.	Setup
+4.	Rate Assignments 
+•	(This section pertains to school fees: the amounts listed here are for each office and subject taking by the students.)
+VI.	Assessment Entry - Direct
+1.	Click the Following: School System
+2.	College
+3.	Transaction Entry
+4.	Assessment Entry – Direct
+•	(In this section, Teachers are responsible for entering each student’s grade in their respective subject.)
+VII.	Subject Assignment and Schedule Assignment
+1.	Click the Following: School System
+2.	Enrollment
+3.	College
+4.	Setup
+5.	Subject Assignment
+•	(Subjects those students must take the same course as are included in this section. It is dependent upon the student’s situation, year, and course.)
+6.	Schedule Assignment
+•	(This section shows the timetable for each subject that each student must take, based on their course. It also depends on the teacher’s availability to teach the course at that time.)
+VIII.	Senior High School Enrollment
+1.	Click the Following: School System
+2.	Enrollment
+3.	Transaction Entry
+4.	SHS
+5.	GS SHS Enrollment
+•	(To enroll, a student needs to visit the school. Before being entered into the system, everything has to be filled out has to be completed.)
+•	School Year – New Code if New School Year (Ex. 006 – 2024-2025)
+•	Student – Name of Student
+•	Level – Year and Strand
+•	Class – Year and Strand A or B
+•	Semester
+•	Platform
+•	(Fees will show up based on their year and strand after encoding,)
+IX.	College Enrollment
+1.	Click the Following: School System
+2.	Enrollment
+3.	Transaction Entry
+4.	College Enrollment
+•	(To enroll, a student needs to visit the school. Before being entered into the system, everything has to be filled out has to be completed.)
+•	Student ID – Name of Student
+•	School Year – New Code if New School Year (Ex. 006 – 2024-2025)
+•	Semester
+•	Course – Course Offered
+•	Level – Year Level
+•	Class – Status
+•	Platform – Teaching Platform
+•	(Student’s Schedule will show up based on their year and strand)
+
